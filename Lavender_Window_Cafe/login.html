@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Member Sign In | Lavender Window Cafe</title>
+<meta name="description" content="Sign in to your Lavender Window Cafe account to access saved favorites, member reward points, and quick orders.">
+<meta name="keywords" content="Lavender Window Cafe login, member sign in, cafe rewards login, Seoul cafe account">
+<meta name="author" content="Lavender Window Cafe">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Member Sign In | Lavender Window Cafe">
+<meta property="og:description" content="Access your Lavender Window Cafe account, reward points, and favorite drinks.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lavender Window Cafe">
+<meta property="og:image" content="images/bg1.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Member Sign In | Lavender Window Cafe">
+<meta name="twitter:description" content="Sign in to your Lavender Window Cafe member account.">
+<meta name="twitter:image" content="images/bg1.jpeg">
+<!-- bootstrap stylesheet CDN -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+<!-- AOS Animation CSS -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<!-- js bootstrap CDN -->
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js" integrity="sha384-7+zCNj/IqJ95wo16oMtfsKbZ9ccEh31eOz1HGyDuCQ6wgnyJNSYdrPa03rtR1zdB" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js" integrity="sha384-QJHtvGhmr9XOIpI6YVutG+2QOK9T+ZnN4kzFN1RtK3zEFEIsxhlmWl5/YESvpZ13" crossorigin="anonymous"></script>
+</head>
+<body id="top">
+
+<!-- header section -->
+<header class="top-header py-2" data-aos="fade-down">
+  <div class="container">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <div class="d-flex flex-wrap justify-content-center justify-content-md-start align-items-center gap-3">
+        <span><i class="bi bi-geo-alt-fill me-1"></i> Lavender Street, Seoul</span>
+        <span class="d-none d-sm-inline text-white-50">|</span>
+        <a href="tel:+821012345678"><i class="bi bi-telephone-fill me-1"></i> +82 10-1234-5678</a>
+        <span class="d-none d-lg-inline text-white-50">|</span>
+        <span class="d-none d-lg-inline"><i class="bi bi-clock-fill me-1"></i> Daily: 8:00 AM - 10:00 PM</span>
+      </div>
+      <div class="d-flex align-items-center gap-2">
+        <span class="badge rounded-pill bg-light text-dark fw-semibold px-3 py-1 d-none d-sm-inline-block">
+          <i class="bi bi-stars text-warning me-1"></i> Fresh Lattes &amp; Artisan Cakes
+        </span>
+        <a href="#" class="social-pill" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="social-pill" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="social-pill" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- navigation with dropdown -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-secondary sticky-top top-0" data-aos="fade-down" data-aos-delay="100">
+  <div class="container">
+    <a href="13-navbar-app.html" class="navbar-brand fs-2 text-white">
+      <i class="bi bi-cup-hot-fill me-2 text-warning"></i><span class="text-dark">la</span>vander <span class="text-dark">wi</span>ndow
+    </a>
+    <button class="navbar-toggler border-white" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-links ms-lg-auto">
+        <li><a href="13-navbar-app.html"><span class="bi bi-house me-1"></span>Home</a></li>
+        <li><a href="about.html">about</a></li>
+        <li><a href="services.html">services</a></li>
+        <li><a href="feedback.html">feedback</a></li>
+        <li class="dropdown">
+          <a class="dropdown-toggle nav-active" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">Account <span class="bi bi-person"></span></a>
+          <ul class="dropdown-menu bg-secondary">
+            <li><a href="register.html">SingUp ! <span class="bi bi-person"></span></a></li>
+            <li><a href="login.html" class="nav-active">Sign In! <span class="bi bi-person"></span></a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- login section -->
+<section class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-10 col-lg-9" data-aos="zoom-in">
+      <div class="auth-card row g-0">
+        <!-- Left Welcome Back Side -->
+        <div class="col-lg-5 auth-side p-4 p-md-5 d-none d-lg-flex flex-column justify-content-between">
+          <div>
+            <span class="badge rounded-pill bg-light text-dark px-3 py-2 mb-3 fw-semibold">Welcome Back</span>
+            <h2 class="fw-bold mb-3">Good to See You Again!</h2>
+            <p class="text-white-50 mb-4">Sign in to view your favorite orders, redeem cafe reward points, and book tables faster.</p>
+            <img src="images/bg1.jpeg" alt="Lavender Window Drinks" class="auth-side-img mb-4">
+            <p class="small text-white-50 mb-0">
+              <i class="bi bi-stars text-warning me-1"></i> Today's Special: Violet Reverie Lavender Latte &amp; Moonlight Mochi
+            </p>
+          </div>
+          <small class="text-white-50">New here? <a href="register.html" class="text-warning fw-semibold text-decoration-none">Create an account</a></small>
+        </div>
+
+        <!-- Right Login Form -->
+        <div class="col-12 col-lg-7 p-4 p-md-5">
+          <div class="mb-4">
+            <h2 class="section-heading mb-1">Sign In to Your Account</h2>
+            <p class="text-muted mb-0">Enter your email and password to continue.</p>
+          </div>
+
+          <div id="loginAlert" class="alert alert-success d-none" role="alert">
+            <i class="bi bi-check-circle-fill me-2"></i>Signed in successfully! Welcome back to Lavender Window Cafe.
+          </div>
+
+          <form onsubmit="document.getElementById('loginAlert').classList.remove('d-none'); this.reset(); return false;">
+            <div class="mb-3">
+              <label for="loginEmail" class="form-label fw-semibold">Email Address</label>
+              <div class="input-group">
+                <span class="input-group-text bg-light"><i class="bi bi-envelope"></i></span>
+                <input type="email" class="form-control" id="loginEmail" placeholder="you@example.com" required>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label for="loginPassword" class="form-label fw-semibold">Password</label>
+              <div class="input-group">
+                <span class="input-group-text bg-light"><i class="bi bi-lock"></i></span>
+                <input type="password" class="form-control" id="loginPassword" placeholder="Enter your password" required>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="rememberMe">
+                <label class="form-check-label small text-muted" for="rememberMe">Remember me</label>
+              </div>
+              <a href="feedback.html" class="small text-decoration-none" style="color: #6d4fa1;">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="btn btn-secondary shop-btn w-100 py-2 fs-6">
+              Sign In <i class="bi bi-box-arrow-in-right ms-1"></i>
+            </button>
+          </form>
+
+          <div class="text-center mt-4 pt-3 border-top">
+            <p class="small text-muted mb-2">Or sign in with</p>
+            <div class="d-flex justify-content-center gap-2 mb-3">
+              <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3"><i class="bi bi-google me-1"></i>Google</button>
+              <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3"><i class="bi bi-facebook me-1"></i>Facebook</button>
+            </div>
+            <p class="small mb-0">Don't have an account? <a href="register.html" class="fw-semibold text-decoration-none" style="color: #6d4fa1;">Sign Up!</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+<footer id="footer" class="cafe-footer text-white pt-5 pb-4 mt-5" data-aos="fade-up">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <h5 class="fs-3 mb-3">
+          <i class="bi bi-cup-hot-fill text-warning me-2"></i>lavender window
+        </h5>
+        <p class="text-white-50 mb-3">
+          A cozy Seoul-inspired cafe serving floral signature lattes, handcrafted cakes, and artisan desserts made fresh every single day.
+        </p>
+        <div class="d-flex gap-2">
+          <a href="#" class="footer-social" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="footer-social" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="footer-social" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="footer-social" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          <a href="#" class="footer-social" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-6 col-lg-2" data-aos="fade-up" data-aos-delay="200">
+        <h6 class="text-uppercase mb-3">Quick Links</h6>
+        <ul class="list-unstyled d-grid gap-2 mb-0">
+          <li><a href="13-navbar-app.html" class="footer-link"><i class="bi bi-chevron-right small me-1"></i>Home</a></li>
+          <li><a href="about.html" class="footer-link"><i class="bi bi-chevron-right small me-1"></i>About Us</a></li>
+          <li><a href="services.html" class="footer-link"><i class="bi bi-chevron-right small me-1"></i>Services</a></li>
+          <li><a href="feedback.html" class="footer-link"><i class="bi bi-chevron-right small me-1"></i>Feedback</a></li>
+          <li><a href="login.html" class="footer-link"><i class="bi bi-chevron-right small me-1"></i>Sign In</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+        <h6 class="text-uppercase mb-3">Opening Hours</h6>
+        <ul class="list-unstyled text-white-50 d-grid gap-2 mb-3">
+          <li><i class="bi bi-clock me-2 text-warning"></i>Mon - Fri: 8:00 AM - 10:00 PM</li>
+          <li><i class="bi bi-clock me-2 text-warning"></i>Saturday: 9:00 AM - 11:00 PM</li>
+          <li><i class="bi bi-clock me-2 text-warning"></i>Sunday: 9:00 AM - 9:30 PM</li>
+        </ul>
+        <p class="small text-white-50 mb-0">
+          <i class="bi bi-check-circle-fill text-success me-1"></i> Dine-in, Takeaway &amp; Custom Cake Orders
+        </p>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+        <h6 class="text-uppercase mb-3">Contact Us</h6>
+        <ul class="list-unstyled text-white-50 d-grid gap-2 mb-3">
+          <li><i class="bi bi-geo-alt-fill me-2 text-warning"></i>24 Lavender Street, Gangnam, Seoul</li>
+          <li><a href="tel:+821012345678" class="footer-link"><i class="bi bi-telephone-fill me-2 text-warning"></i>+82 10-1234-5678</a></li>
+          <li><a href="https://wa.me/821012345678?text=Hello%20Lavender%20Window%20Cafe!" target="_blank" rel="noopener noreferrer" class="footer-link"><i class="bi bi-whatsapp me-2 text-success"></i>Chat on WhatsApp</a></li>
+          <li><a href="mailto:hello@lavenderwindow.cafe" class="footer-link"><i class="bi bi-envelope-fill me-2 text-warning"></i>hello@lavenderwindow.cafe</a></li>
+        </ul>
+        <form onsubmit="return false;">
+          <label for="newsletterEmail" class="form-label small text-white-50">Subscribe for seasonal offers</label>
+          <div class="input-group input-group-sm">
+            <input type="email" id="newsletterEmail" class="form-control" placeholder="Your email">
+            <button class="btn btn-warning fw-semibold" type="button">Join</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <hr class="footer-divider my-4">
+
+    <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small text-white-50">
+      <p class="mb-0">&copy; 2026 Lavender Window Cafe. All rights reserved.</p>
+      <div class="d-flex gap-3">
+        <a href="register.html" class="footer-link">Join Membership</a>
+        <a href="feedback.html" class="footer-link">Support</a>
+        <a href="#top" class="footer-link">Back to Top <i class="bi bi-arrow-up-short"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Fixed-on-scroll Animated Call & WhatsApp Floating Buttons -->
+<div class="floating-contact-bar" data-aos="fade-left" data-aos-delay="200">
+  <div class="floating-action-item">
+    <span class="floating-label">Call Us: +82 10-1234-5678</span>
+    <a href="tel:+821012345678" class="floating-btn floating-call-btn" aria-label="Call Lavender Window Cafe">
+      <i class="bi bi-telephone-fill"></i>
+    </a>
+  </div>
+  <div class="floating-action-item">
+    <span class="floating-label">Send WhatsApp Message</span>
+    <a href="https://wa.me/821012345678?text=Hello%20Lavender%20Window%20Cafe%2C%20I%20would%20like%20to%20order!" target="_blank" rel="noopener noreferrer" class="floating-btn floating-whatsapp-btn" aria-label="Send message on WhatsApp">
+      <i class="bi bi-whatsapp"></i>
+    </a>
+  </div>
+</div>
+
+<!-- AOS Animation JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    easing: 'ease-in-out',
+    once: true,
+    offset: 60
+  });
+</script>
+</body>
+</html>
